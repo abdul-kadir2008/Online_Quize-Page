@@ -1,0 +1,28 @@
+.Main_continer {
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+    border: 5px solid black;
+    background-color: aliceblue;
+    font-size: x-large;
+}
+
+#Heading {
+    border: 2px solid black;
+    gap: 20px;
+    align-items: center;
+    justify-items: center;
+    background-color: rgb(227, 231, 235);
+    margin-top: -10px;
+}
+
+#contant {
+    border: 1px solid black;
+    font-size: 20px;
+
+}
+
+#Quistion {
+    border: 1px solid black;
+}
